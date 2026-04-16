@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css'>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.0/css/bootstrap.min.css'>
+    <style> <%- include('style.css') %> </style>
+
+    <script>
+        // This code will run on the client-side
+        const isLoggedIn = localStorage.getItem('loggedIn');
+    </script>
+</head>
+<body>
+    
+    <div class="four" style="padding-top: 50px">
+        <h1>
+            <span style="color: white"> Welcome to our <em id="anpr" style="font-size: 80px; color: #FE794E;">ANPR</em> Website</span>
+        </h1>
+    </div>
+
+
+
+   
+    <div class="arrow bounce">
+
+    </div>
+    
+    <section>
+        <div class="content" style="text-align: center; margin-bottom:20px " >
+            <p style="font-size:20px" ><span style="color: #FE794E; font-size: 30px;">Automatic Number Plate Recognition</span> (ANPR), also known as License Plate Recognition (LPR), is a sophisticated technology that automates the process of identifying and recording vehicle license plates. We are trying to make license plate recognition better with cutting-edge technology and user-friendly solutions. Our Automatic Number Plate Recognition (ANPR) project is designed to streamline the process of vehicle identification and record-keeping.</p>
+            <div class="button-container">
+                <button id="search_loader">
+                    <a href="/search"  >search</a>
+                </button>
+                <% if (not_logged) { %>
+                    <button id="login_button">
+                        <a href="/login">Login</a>
+                    </button>
+                    <% } else { %>
+                        <!-- You can add any other content or functionality for logged-in users here -->
+                        <button id="logout_button">
+                            <a href="/logout">Logout</a>
+                        </button>
+                        <% } %>
+                    </div>
+                </div>
+                
+            </section>
+            
+            <div id="wrapper">
+                <div id="wrapper-inner">
+              <div id="scroll-down">
+                <span class="arrow-down">
+                <!-- css generated icon -->
+                </span>
+                <span id="scroll-title">
+                  Scroll down
+                </span>
+              </div>
+                </div>
+            </div>
+        
+
+
+    <div class="features swipper">
+        <img src="https://wallpapercave.com/wp/wp7889953.jpg" alt="Machine Learning">
+        <div class="text-container">
+            <h2>Advanced Recognition Algorithm</h2>
+            <p>Our system employs state-of-the-art algorithms to accurately identify license plates in various lighting as well as environmental conditions, ensuring reliability and precision.</p>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="image-container" id="security">
+          <img id="left-image" src="https://img.freepik.com/premium-vector/cyber-security-concept-with-hud-element-blue-tone-background_99087-130.jpg?w=360" alt="Image 1">
+          <h3 >Integration Capabilities</h3>
+          <p>Our ANPR system boasts seamless integration capabilities, allowing it to easily integrate with existing security infrastructure, access control systems, and third-party applications.</p>
+        </div>
+        <div class="image-container" id="search">
+          <img  id="right-image" src="https://www.nist.gov/sites/default/files/images/2020/04/15/VLADGRIN_cyber_TREC_SS_96758821.png" alt="Image 2">
+          <h3 style="text-align:center;" >Seamless Search Functionality</h3>
+          <p style="text-align:center" >Easily search and retrieve vehicle records with our intuitive search interface, enabling quick access to essential information of the vehicles.</p>
+        </div>
+      </div>
+      
+      <div class="container2" >
+        <div class="image-container2"  >
+            <img src="https://www.techspot.com/articles-info/2016/images/2020-05-10-image-2.jpg" alt="">
+
+        </div>
+        <div class="image-container2" id="record-keeping">
+            <h3>Streamlined Record Keeping</h3>
+            <p>Automatic documenting of vehicle movements, timestamps, and pertinent information, supporting traffic management, law enforcement, and security endeavors seamlessly.</p>
+        </div>
+      </div>
+
+      <!-- Explaination of our pipeline -->
+      
+      <div class="pipeline">
+        <h2>Behind The Curtain</h2>
+        <p class="tagline">(Unveiling the magic)</p>
+      </div>
+
+      <div class="grid-container">
+        <div class="grid-item">
+            <img src="https://silentpcreview.com/wp-content/uploads/2023/04/raspberry-pi-5-release-date-specs-price.jpg" alt="raspberry-pi-5">
+            <p class="img_name">Raspberry-Pi-5</p>
+        </div>
+        <div class="grid-item">
+            <img src="https://www.getuscart.com/images/thumbs/0584059_ir-illuminator850nm-6-led-ir-illuminatorsir-lights-for-security-cameraslong-range-infrared-lightoutd.jpeg" alt="IR-illuminators">
+            <p class="img_name">IR-illuminators</p>
+        </div>
+        <div class="grid-item">
+            <img src="https://lh3.googleusercontent.com/ZvKMPyN3FDQuMmTTi2IVCESKi9dj6wLAs7fu4hWcSk5VYaRumgc1Y756tSYMch8PnMnkjhol1z1LeDKOCMitES_dPnRJuso27E7GOw=w2000-rw" alt="M2 Accelerator">
+            <p class="img_name">M2-Accelerator</p>
+        </div>  
+        <div class="grid-item">
+            <img src="https://assets.raspberrypi.com/static/c2af6b4a57b2100026272262b6631dae/2b8d7/documentation.webp" alt="Raspberry-Pi">
+            <p class="img_name">Raspberry-Pi-Camera-module</p>
+        </div>
+ 
+      </div>
+
+
+
+
+    <div class="profiles">
+        <h2>Contributions</h2>
+        <p class="persons">(Who are we?)</p>
+
+        <div class="contributions">
+            <div class="individual">
+                <img src="https://wallpapercave.com/wp/wp9566448.jpg" alt="Individual 1">
+                <h3>Vibhu</h3>
+                <p style=" margin-top:10px " >Contributions of Individual 1</p>
+            </div>
+            <div class="individual">
+                <img src="https://wallpapercave.com/wp/wp9566448.jpg" alt="Individual 1">
+                <h3>Chetan Kukreja</h3>
+                <p  style=" margin-top:10px ">Contributions of Individual 1</p>
+            </div>
+            <div class="individual">
+                <img src="https://wallpapercave.com/wp/wp9566448.jpg" alt="Individual 1">
+                <h3>Priyam</h3>
+                <p  style=" margin-top:10px ">Contributions of Individual 1</p>
+            </div>
+            <div class="individual">
+                <img src="https://wallpapercave.com/wp/wp9566448.jpg" alt="Individual 1">
+                <h3>Niharika</h3>
+                <p  style=" margin-top:10px ">Contributions of Individual 1</p>
+            </div>
+            <div class="individual">
+                <img src="https://wallpapercave.com/wp/wp9566448.jpg" alt="Individual 1">
+                <h3>Mihir Chandra</h3>
+                <p  style=" margin-top:10px " >Contributions of Individual 1</p>
+            </div>
+            <div class="individual">
+                <img src="https://wallpapercave.com/wp/wp9566448.jpg" alt="Individual 1">
+                <h3>Samyak Mayank</h3>
+                <p  style=" margin-top:10px " >Contributions of Individual 1</p>
+            </div>
+            <!-- Add more individual divs as needed -->
+        </div>
+
+    </div>
+
+    <script src='https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js'></script>
+    <script src='https://cdn.jsdelivr.net/npm/tsparticles@1.26.0/dist/tsparticles.min.js'></script>
+    <script src='https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js'></script>
+    <script src='https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js'></script>
+    <script> 
+        <%- include('script.js') %> 
+    </script>
+    
+</body>
+</html>

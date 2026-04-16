@@ -1,0 +1,58 @@
+<%- include('layout/header.ejs')  %>
+
+    </div>
+    <div class="app-content">
+      
+      <!-- Here adding the frames / angles frome where video can be viewed -->
+
+      <div class="camera-dropdown">
+        <label for="camera-select">Select Camera : </label>
+        <select id="camera-select">
+          <option value="http://192.168.50.141:8000/stream.mjpg">Camera Angle 1</option>
+          <option value="http://192.168.50.142:8000/stream.mjpg">Camera Angle 2</option>
+          <option value="http://192.168.50.142:8000/stream.mjpg">Camera Angle 3</option>
+
+        </select>
+      </div>
+      
+      
+      <div class="products-area-wrapper">
+        <div id="search-results-container">
+          <img id="video-stream" src="" alt="Video Stream">
+        </div>
+      </div>
+      
+      <%- include('layout/footer.ejs') %>
+      
+      <script>
+        const videoStream = document.getElementById('video-stream');
+        const videoFeed = 'http://192.168.168.1:8000/stream.mjpg'; // Update with your Flask server's address and video feed route
+      
+        let streamInterval;
+      
+        const streamVideo = () => {
+          const img = new Image();
+          img.onload = () => {
+            videoStream.src = img.src;
+          };
+          img.onerror = () => {
+            console.error('Error loading video stream');
+            clearInterval(streamInterval);
+          };
+          img.src = videoFeed;
+        };
+      
+        const startStream = () => {
+          streamInterval = setInterval(streamVideo, 100); // Request next frame after 100ms (10fps)
+        };
+      
+        const stopStream = () => {
+          clearInterval(streamInterval);
+        };
+      
+        window.addEventListener('online', startStream);
+        window.addEventListener('offline', stopStream);
+      
+        startStream();
+      </script>
+      

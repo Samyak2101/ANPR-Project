@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['0', '1', '3', '4', '9']
+
+roboflow:
+  workspace: anpr-lbu8k
+  project: numberplates-ruh0q
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/anpr-lbu8k/numberplates-ruh0q/dataset/2
